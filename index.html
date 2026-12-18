@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasty Bites - Food Menu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <h1>Tasty Bites</h1>
+    <p>Fresh food, made with love</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Search box -->
+    <div class="controls">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search food..."
+        autocomplete="off"
+      />
+    </div>
+
+    <!-- Category buttons (filled by JS) -->
+    <div class="categories" id="categoryButtons"></div>
+
+    <!-- Menu grid (filled by JS) -->
+    <section class="menu-grid" id="menuGrid"></section>
+
+    <!-- Message when nothing found -->
+    <p class="empty" id="emptyMessage">No dishes found.</p>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tasty Bites. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
